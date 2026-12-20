@@ -1,0 +1,128 @@
+{
+  "version": "0.1",
+  "species": "Homo sapiens",
+  "disease": "Rheumatoid arthritis",
+  "efo_id": "EFO_0000685",
+  "focus_genes": [
+    "IRF5",
+    "NFKBIE"
+  ],
+  "genome_build": "GRCh38",
+  "studies": [
+    {
+      "id": "GCST90132222",
+      "role": "primary_multi_ancestry",
+      "label": "RA multi-ancestry discovery"
+    },
+    {
+      "id": "GCST90132223",
+      "role": "european_discovery",
+      "label": "RA European discovery"
+    },
+    {
+      "id": "GCST90132224",
+      "role": "east_asian_discovery",
+      "label": "RA East Asian discovery"
+    },
+    {
+      "id": "GCST90132225",
+      "role": "seropositive_multi_ancestry",
+      "label": "Seropositive RA multi-ancestry"
+    },
+    {
+      "id": "GCST90132226",
+      "role": "seropositive_european",
+      "label": "Seropositive RA European"
+    },
+    {
+      "id": "GCST90132227",
+      "role": "seropositive_east_asian",
+      "label": "Seropositive RA East Asian"
+    }
+  ],
+  "conditions": {
+    "synovial_macrophage": {
+      "curie": "UBERON:0007616_CL:0000235",
+      "label": "Synovial tissue macrophage",
+      "role": "primary_target"
+    },
+    "synovial_fibroblast": {
+      "curie": "UBERON:0007616_CL:0000057",
+      "label": "Synovial fibroblast",
+      "role": "non_immune_control"
+    },
+    "synovial_t_cell": {
+      "curie": "UBERON:0007616_CL:0000084",
+      "label": "Synovial T cell",
+      "role": "immune_control"
+    },
+    "synovial_endothelial_cell": {
+      "curie": "UBERON:0007616_CL:0000115",
+      "label": "Synovial endothelial cell",
+      "role": "stromal_control"
+    }
+  },
+  "positive_controls": [],
+  "negative_controls": [],
+  "locus_boundaries": {
+    "primary_chromosomes": [
+      "chr1",
+      "chr2",
+      "chr3",
+      "chr4",
+      "chr5",
+      "chr7",
+      "chr8",
+      "chr9",
+      "chr10",
+      "chr11",
+      "chr12",
+      "chr13",
+      "chr14",
+      "chr15",
+      "chr16",
+      "chr17",
+      "chr18",
+      "chr19",
+      "chr20",
+      "chr21",
+      "chr22"
+    ],
+    "mhc_separate_analysis": true,
+    "mhc_grch38": {
+      "chromosome": "chr6",
+      "start": 25000000,
+      "end": 35000000
+    }
+  },
+  "thresholds": {
+    "pip_min": 0.1,
+    "credible_set_95": true,
+    "macrophage_quantile_high": 0.95,
+    "control_quantile_low": 0.5,
+    "specificity_delta_min": 0.25,
+    "donor_effect_percentile_min": 0.8
+  },
+  "alphascores": {
+    "live_outputs": [
+      "RNA_SEQ",
+      "SC_GENE_EXPRESSION"
+    ],
+    "atlas_outputs": [
+      "RNA_SEQ"
+    ],
+    "sequence_length": 1000000
+  },
+  "treatments": [
+    "TNF inhibitor",
+    "JAK inhibitor"
+  ],
+  "state_labels": [
+    "active",
+    "refractory",
+    "remission",
+    "TREM2_high",
+    "LYVE1_positive",
+    "SPP1_associated"
+  ]
+}

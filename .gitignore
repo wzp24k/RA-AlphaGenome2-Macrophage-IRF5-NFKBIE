@@ -1,0 +1,55 @@
+# Credentials
+API.txt
+.env
+.env.*
+
+# Manuscript, data, templates, and local working material
+manuscript/
+data1/
+templates/
+experimental_design/
+data/
+work/
+reference/
+results/
+*.docx
+*.pdf
+*.drawio
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# R and editor state
+.Rhistory
+.RData
+.Rproj.user/
+.vscode/
+.idea/
+
+# Temporary files and large binary indexes
+*.tmp_*
+*.tbi
+*.bai
+*.csi
+*.log
+*.gz
+*.tar
+*.zip
+*.rds
+*.h5ad
+*.parquet
+*.csv
+
+# Generated figures
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
